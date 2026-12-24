@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2023 東京 · 父子行</title><style>body{margin:0;font-family:"Noto Serif TC",serif;background:#f7f3ec;color:#26303a}header{height:84vh;background:url(images/tok-014.jpg) center 35%/cover;display:flex;align-items:flex-end;color:#fff}header div{padding:40px;background:linear-gradient(transparent,rgba(15,35,55,.8));width:100%}h1{font-size:clamp(34px,7vw,64px);margin:0}header p{font-size:18px}nav{position:sticky;top:0;background:#14506bee;padding:10px;text-align:center;z-index:5}nav a{color:#e8f2f8;margin:0 8px;text-decoration:none;font-size:14px}section{max-width:1180px;margin:0 auto;padding:44px 20px}section>p{line-height:1.9;font-size:17px}.date{color:#c05a2e;letter-spacing:2px;font-size:14px}h2{font-size:32px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}figure{margin:0;background:#fff;padding:8px;box-shadow:0 2px 10px rgba(39,65,86,.12)}figure img{width:100%;height:300px;object-fit:cover;cursor:pointer;display:block}figcaption{padding:10px 4px 4px;font-size:15px;line-height:1.6}figcaption span{display:block;color:#999;font-size:12px}.mood{background:#e9e2d2}.mood p{font-size:18px;line-height:2}#lb{display:none;position:fixed;inset:0;background:rgba(10,18,28,.95);z-index:50;text-align:center}#lb img{max-width:92vw;max-height:82vh;margin-top:4vh}#lb button{position:absolute;background:none;border:none;color:#fff;font-size:42px;cursor:pointer}#close{top:10px;right:22px}#prev{left:16px;top:45%}#next{right:16px;top:45%}#cap{color:#eee;padding:12px;font-size:16px}
+/* Motion effects v3 */
+html{scroll-behavior:smooth}
+header,.hero{position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-6%;background-image:var(--hero,none);background-position:center 30%;background-size:cover;animation:kb 18s ease-in-out infinite alternate;z-index:0}
+header>*{position:relative;z-index:1}
+.hero>img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
+h1{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;background:#e08a4c;width:0;z-index:99}
+html.motion figure,html.motion .card{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+html.motion figure.in,html.motion .card.in{opacity:1;transform:none}
+figure:hover,.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+figure img,.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+figure:hover img,.card:hover img{transform:scale(1.045)}
+.grid,.cards{perspective:900px}
+html.motion section h2,html.motion .ch h2{position:relative;display:inline-block}
+html.motion section h2::after,html.motion .ch h2::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:linear-gradient(90deg,#e08a4c,#f0c040);transition:width 1s cubic-bezier(.2,.7,.2,1) .2s}
+html.motion section h2.in::after,html.motion .ch h2.in::after{width:100%}
+nav a{transition:color .25s}
+nav a.active{color:#ffd9ae;font-weight:700}
+#topBtn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:#274156;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:all .4s ease;z-index:60;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#topBtn.show{opacity:1;pointer-events:auto;transform:none}
+#topBtn:hover{background:#e08a4c;transform:translateY(-3px)}
+#lb img{animation:zoomin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoomin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.motion figure,html.motion .card{opacity:1;transform:none}}
+</style><script>document.documentElement.classList.add('motion')</script></head><body>
+<header><div><h1>2023 東京 · 父子行</h1><p>2023 年 8 月 22 日 – 25 日 · 晴空塔 · 淺草 · teamLab · 台場 · 上野 · 秋葉原 · 新宿 · 共 200 張</p></div></header>
+<nav><a href="#ch1">出發，登上晴空塔</a><a href="#ch2">水族館與淺草之夜</a><a href="#ch3">teamLab 的光影世界</a><a href="#ch4">台場，鋼彈與自由女神</a><a href="#ch5">上野，博物館裡的大世界</a><a href="#ch6">阿美橫町、秋葉原與東京車站</a><a href="#ch7">新宿白天，拉麵與模型</a><a href="#ch8">歌舞伎町之夜，宵夜收尾</a><a href="#mood">心情寫照</a></nav>
+<section id="ch1"><div class="date">2023 年 8 月 22 日</div><h2>第一章 · 出發，登上晴空塔</h2><p>清晨的日出送父子出發。抵達東京後搭電車進城，第一站就是晴空塔——在塔下合照、吃拉麵，再登上展望台，把整座東京收進眼底。</p><div class="grid"><figure><img loading="lazy" src="images/tok-001.jpg" alt="清晨的日出，城市還沒醒，父子東京行從這道光開始"><figcaption>清晨的日出，城市還沒醒，父子東京行從這道光開始<span>2023-08-22 05:41 · IMG_7273 · 1/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-002.jpg" alt="機場大廳父子自拍，兒子比著手勢，笑容藏不住"><figcaption>機場大廳父子自拍，兒子比著手勢，笑容藏不住<span>2023-08-22 06:10 · IMG_7276 · 2/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-003.jpg" alt="出發前的早餐，可頌、香蕉和一顆蛋，簡單吃飽再上路"><figcaption>出發前的早餐，可頌、香蕉和一顆蛋，簡單吃飽再上路<span>2023-08-22 07:10 · IMG_7280 · 3/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-004.jpg" alt="機場裡的黃色機器人，兒子還沒登機就先被逗樂"><figcaption>機場裡的黃色機器人，兒子還沒登機就先被逗樂<span>2023-08-22 07:51 · IMG_7281 · 4/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-005.jpg" alt="兒子拖著行李走在機場，背影已經有旅人的樣子"><figcaption>兒子拖著行李走在機場，背影已經有旅人的樣子<span>2023-08-22 08:20 · IMG_7282 · 5/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-006.jpg" alt="機艙裡父子搞怪自拍，一個張大嘴、一個笑開懷"><figcaption>機艙裡父子搞怪自拍，一個張大嘴、一個笑開懷<span>2023-08-22 08:26 · IMG_7286 · 6/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-007.jpg" alt="座位上父子合照，兒子比出勝利手勢"><figcaption>座位上父子合照，兒子比出勝利手勢<span>2023-08-22 13:14 · IMG_7293 · 7/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-008.jpg" alt="抵達東京，停機坪上的日航客機與藍天白雲"><figcaption>抵達東京，停機坪上的日航客機與藍天白雲<span>2023-08-22 13:23 · IMG_7294 · 8/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-009.jpg" alt="車站裡父子自拍，正式踏上東京的土地"><figcaption>車站裡父子自拍，正式踏上東京的土地<span>2023-08-22 13:48 · IMG_7295 · 9/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-010.jpg" alt="電車上父子並肩坐著，窗外是東京的街景"><figcaption>電車上父子並肩坐著，窗外是東京的街景<span>2023-08-22 14:01 · IMG_7297 · 10/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-011.jpg" alt="兒子在電車裡對鏡頭做鬼臉，旅途的興奮全寫在臉上"><figcaption>兒子在電車裡對鏡頭做鬼臉，旅途的興奮全寫在臉上<span>2023-08-22 14:01 · IMG_7299 · 11/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-012.jpg" alt="綠橘相間的電車進站，月台上人來人往"><figcaption>綠橘相間的電車進站，月台上人來人往<span>2023-08-22 14:19 · IMG_7303 · 12/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-013.jpg" alt="晴空塔下父子擠進畫面，塔身直衝雲霄"><figcaption>晴空塔下父子擠進畫面，塔身直衝雲霄<span>2023-08-22 15:53 · IMG_7327 · 13/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-014.jpg" alt="父子站在晴空塔前合照，藍天白雲配上高塔"><figcaption>父子站在晴空塔前合照，藍天白雲配上高塔<span>2023-08-22 15:53 · IMG_7329 · 14/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-015.jpg" alt="兒子拿著晴空塔門票，準備登塔看東京"><figcaption>兒子拿著晴空塔門票，準備登塔看東京<span>2023-08-22 15:58 · IMG_7331 · 15/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-016.jpg" alt="餐廳裡兒子舉著菜單，選好了想吃的拉麵"><figcaption>餐廳裡兒子舉著菜單，選好了想吃的拉麵<span>2023-08-22 16:09 · IMG_7334 · 16/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-017.jpg" alt="爸爸坐在餐廳裡舉杯，第一天先乾一杯啤酒"><figcaption>爸爸坐在餐廳裡舉杯，第一天先乾一杯啤酒<span>2023-08-22 16:12 · IMG_7337 · 17/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-018.jpg" alt="熱騰騰的拉麵上桌，叉燒、溏心蛋和蔥花堆得滿滿"><figcaption>熱騰騰的拉麵上桌，叉燒、溏心蛋和蔥花堆得滿滿<span>2023-08-22 16:22 · IMG_7348 · 18/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-019.jpg" alt="兒子低頭專心吃拉麵，筷子夾起麵條大口吸"><figcaption>兒子低頭專心吃拉麵，筷子夾起麵條大口吸<span>2023-08-22 16:22 · IMG_7349 · 19/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-020.jpg" alt="從晴空塔展望台俯瞰東京，密密麻麻的屋頂延伸到天邊"><figcaption>從晴空塔展望台俯瞰東京，密密麻麻的屋頂延伸到天邊<span>2023-08-22 16:48 · IMG_7360 · 20/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-021.jpg" alt="展望台裡發光的 WISH 字樣，掛滿了祈願的彩帶"><figcaption>展望台裡發光的 WISH 字樣，掛滿了祈願的彩帶<span>2023-08-22 16:51 · IMG_7366 · 21/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-022.jpg" alt="父子在展望台的拍照點合影，背後是彩繪布景"><figcaption>父子在展望台的拍照點合影，背後是彩繪布景<span>2023-08-22 17:07 · IMG_7382 · 22/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-023.jpg" alt="兒子站在粉紅色愛心塗鴉牆前，回頭看鏡頭"><figcaption>兒子站在粉紅色愛心塗鴉牆前，回頭看鏡頭<span>2023-08-22 17:13 · IMG_7385 · 23/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-024.jpg" alt="窗邊的一杯啤酒，配著腳下整座東京的景色"><figcaption>窗邊的一杯啤酒，配著腳下整座東京的景色<span>2023-08-22 17:27 · IMG_7404 · 24/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-025.jpg" alt="展望台玻璃地板，低頭就能看見腳下的街道"><figcaption>展望台玻璃地板，低頭就能看見腳下的街道<span>2023-08-22 17:43 · IMG_7413 · 25/200</span></figcaption></figure></div></section><section id="ch2"><div class="date">2023 年 8 月 22 日</div><h2>第二章 · 水族館與淺草之夜</h2><p>傍晚走進水族館看水母與企鵝，入夜後到淺草：雷門的大燈籠、五重塔的燈光、運河邊的晴空塔倒影，東京的第一個夜晚很溫柔。</p><div class="grid"><figure><img loading="lazy" src="images/tok-026.jpg" alt="水族館裡紫色水母在藍光中漂浮，像一盞盞小燈"><figcaption>水族館裡紫色水母在藍光中漂浮，像一盞盞小燈<span>2023-08-22 18:00 · IMG_7432 · 26/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-027.jpg" alt="深藍色水槽裡魚群游過，水光映得整面牆發亮"><figcaption>深藍色水槽裡魚群游過，水光映得整面牆發亮<span>2023-08-22 18:10 · IMG_7440 · 27/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-028.jpg" alt="企鵝站在岩石上，水族館的藍色燈光像夜晚的海"><figcaption>企鵝站在岩石上，水族館的藍色燈光像夜晚的海<span>2023-08-22 18:12 · IMG_7441 · 28/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-029.jpg" alt="兒子站在金魚與紅燈籠的展區前，燈光映紅了臉"><figcaption>兒子站在金魚與紅燈籠的展區前，燈光映紅了臉<span>2023-08-22 18:21 · IMG_7446 · 29/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-030.jpg" alt="爸爸在金魚展區前留影，身後是成串的紅燈籠"><figcaption>爸爸在金魚展區前留影，身後是成串的紅燈籠<span>2023-08-22 18:21 · IMG_7447 · 30/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-031.jpg" alt="入夜的晴空塔點亮燈光，塔下是 Solamachi 的招牌"><figcaption>入夜的晴空塔點亮燈光，塔下是 Solamachi 的招牌<span>2023-08-22 18:56 · IMG_7465 · 31/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-032.jpg" alt="晴空塔塔尖亮起紫光，夜空下格外醒目"><figcaption>晴空塔塔尖亮起紫光，夜空下格外醒目<span>2023-08-22 19:13 · IMG_7475 · 32/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-033.jpg" alt="父子夜裡在晴空塔前自拍，塔身在身後發光"><figcaption>父子夜裡在晴空塔前自拍，塔身在身後發光<span>2023-08-22 19:13 · IMG_7477 · 33/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-034.jpg" alt="運河兩岸燈火倒映水面，晴空塔在遠處守著夜色"><figcaption>運河兩岸燈火倒映水面，晴空塔在遠處守著夜色<span>2023-08-22 19:16 · IMG_7479 · 34/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-035.jpg" alt="淺草雷門夜景，大紅燈籠高掛，人潮在門前穿梭"><figcaption>淺草雷門夜景，大紅燈籠高掛，人潮在門前穿梭<span>2023-08-22 19:37 · IMG_7492 · 35/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-036.jpg" alt="走近雷門，風神雷神像與大燈籠近在眼前"><figcaption>走近雷門，風神雷神像與大燈籠近在眼前<span>2023-08-22 19:37 · IMG_7493 · 36/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-037.jpg" alt="父子在雷門大燈籠下自拍，兩個人都笑得開心"><figcaption>父子在雷門大燈籠下自拍，兩個人都笑得開心<span>2023-08-22 19:38 · IMG_7498 · 37/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-038.jpg" alt="商店街鐵捲門上的浮世繪壁畫，夜裡也熱鬧"><figcaption>商店街鐵捲門上的浮世繪壁畫，夜裡也熱鬧<span>2023-08-22 19:41 · IMG_7512 · 38/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-039.jpg" alt="淺草夜晚的街道，燈籠一盞盞亮著，行人慢慢走"><figcaption>淺草夜晚的街道，燈籠一盞盞亮著，行人慢慢走<span>2023-08-22 19:42 · IMG_7516 · 39/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-040.jpg" alt="淺草街頭望向晴空塔，塔尖在夜空裡閃著光"><figcaption>淺草街頭望向晴空塔，塔尖在夜空裡閃著光<span>2023-08-22 19:43 · IMG_7520 · 40/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-041.jpg" alt="淺草寺五重塔夜裡打上燈光，層層屋簷分明"><figcaption>淺草寺五重塔夜裡打上燈光，層層屋簷分明<span>2023-08-22 19:46 · IMG_7538 · 41/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-042.jpg" alt="淺草寺寶藏門夜景，紅色建築在燈光下莊嚴又溫暖"><figcaption>淺草寺寶藏門夜景，紅色建築在燈光下莊嚴又溫暖<span>2023-08-22 19:46 · IMG_7541 · 42/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-043.jpg" alt="淺草小巷裡的居酒屋，暖簾與燈籠透出熱氣"><figcaption>淺草小巷裡的居酒屋，暖簾與燈籠透出熱氣<span>2023-08-22 19:57 · IMG_7544 · 43/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-044.jpg" alt="晚餐桌上兒子吃著定食，桌上還有爸爸的啤酒"><figcaption>晚餐桌上兒子吃著定食，桌上還有爸爸的啤酒<span>2023-08-22 22:22 · IMG_7568 · 44/200</span></figcaption></figure></div></section><section id="ch3"><div class="date">2023 年 8 月 23 日</div><h2>第三章 · teamLab 的光影世界</h2><p>第二天走進 teamLab Planets：水晶光幕、彩色光影地板、會變色的大球與垂吊花園，父子在光裡笑成一團，照片怎麼拍都像夢境。</p><div class="grid"><figure><img loading="lazy" src="images/tok-045.jpg" alt="第二天早餐，爸爸在餐廳裡笑著吃東西"><figcaption>第二天早餐，爸爸在餐廳裡笑著吃東西<span>2023-08-23 08:13 · IMG_7575 · 45/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-046.jpg" alt="teamLab Planets 入口，排隊的人潮與藍天下的招牌"><figcaption>teamLab Planets 入口，排隊的人潮與藍天下的招牌<span>2023-08-23 10:13 · IMG_7582 · 46/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-047.jpg" alt="紫色光幕垂落如瀑布，走進去像走進星河"><figcaption>紫色光幕垂落如瀑布，走進去像走進星河<span>2023-08-23 10:37 · IMG_7603 · 47/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-048.jpg" alt="鏡面地板映出雙腳與滿天星光，分不清上下"><figcaption>鏡面地板映出雙腳與滿天星光，分不清上下<span>2023-08-23 10:39 · IMG_7618 · 48/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-049.jpg" alt="兒子在水晶光幕裡自拍，背景閃爍如銀河"><figcaption>兒子在水晶光幕裡自拍，背景閃爍如銀河<span>2023-08-23 10:39 · IMG_7621 · 49/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-050.jpg" alt="紫色光線從天花板放射下來，像一場光的雨"><figcaption>紫色光線從天花板放射下來，像一場光的雨<span>2023-08-23 10:40 · IMG_7623 · 50/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-051.jpg" alt="兒子站在銀色光幕前，白衣被光點包圍"><figcaption>兒子站在銀色光幕前，白衣被光點包圍<span>2023-08-23 10:42 · IMG_7635 · 51/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-052.jpg" alt="父子在光幕前合照，身後是整片閃爍的星海"><figcaption>父子在光幕前合照，身後是整片閃爍的星海<span>2023-08-23 10:43 · IMG_7638 · 52/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-053.jpg" alt="父子在光幕裡大笑自拍，兒子笑到張開嘴"><figcaption>父子在光幕裡大笑自拍，兒子笑到張開嘴<span>2023-08-23 10:43 · IMG_7640 · 53/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-054.jpg" alt="兒子在藍色光幕前比手勢，光點落在肩上"><figcaption>兒子在藍色光幕前比手勢，光點落在肩上<span>2023-08-23 10:43 · IMG_7651 · 54/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-055.jpg" alt="藍光裡父子合照，兩個人的臉都被染成藍色"><figcaption>藍光裡父子合照，兩個人的臉都被染成藍色<span>2023-08-23 10:45 · IMG_7657 · 55/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-056.jpg" alt="彩色光影在地板上流動，遊客赤腳走過花海"><figcaption>彩色光影在地板上流動，遊客赤腳走過花海<span>2023-08-23 10:52 · IMG_7691 · 56/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-057.jpg" alt="兒子站在彩色光影地板上，身後人來人往"><figcaption>兒子站在彩色光影地板上，身後人來人往<span>2023-08-23 10:52 · IMG_7692 · 57/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-058.jpg" alt="兒子在光影展區托著下巴，彩光映在腳邊"><figcaption>兒子在光影展區托著下巴，彩光映在腳邊<span>2023-08-23 10:54 · IMG_7700 · 58/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-059.jpg" alt="粉紅色大球填滿展間，像走進夢裡的泡泡世界"><figcaption>粉紅色大球填滿展間，像走進夢裡的泡泡世界<span>2023-08-23 10:56 · IMG_7701 · 59/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-060.jpg" alt="綠光裡兒子站在大球之間，身影若隱若現"><figcaption>綠光裡兒子站在大球之間，身影若隱若現<span>2023-08-23 10:56 · IMG_7707 · 60/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-061.jpg" alt="父子在白色大球前合照，笑容被柔光包圍"><figcaption>父子在白色大球前合照，笑容被柔光包圍<span>2023-08-23 10:56 · IMG_7711 · 61/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-062.jpg" alt="綠色燈光下父子自拍，身後的大球透著光"><figcaption>綠色燈光下父子自拍，身後的大球透著光<span>2023-08-23 10:56 · IMG_7713 · 62/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-063.jpg" alt="紅光展間裡兒子站著，整個人被染成紅色"><figcaption>紅光展間裡兒子站著，整個人被染成紅色<span>2023-08-23 10:57 · IMG_7715 · 63/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-064.jpg" alt="紫光裡兒子的側臉，大球的影子落在身後"><figcaption>紫光裡兒子的側臉，大球的影子落在身後<span>2023-08-23 10:57 · IMG_7717 · 64/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-065.jpg" alt="紫色展間裡兒子做鬼臉，玩得不亦樂乎"><figcaption>紫色展間裡兒子做鬼臉，玩得不亦樂乎<span>2023-08-23 10:57 · IMG_7718 · 65/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-066.jpg" alt="暖黃燈光下父子合照，大球在身後發著柔光"><figcaption>暖黃燈光下父子合照，大球在身後發著柔光<span>2023-08-23 10:58 · IMG_7723 · 66/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-067.jpg" alt="紅光裡父子自拍，背景是滿滿的圓球"><figcaption>紅光裡父子自拍，背景是滿滿的圓球<span>2023-08-23 10:58 · IMG_7724 · 67/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-068.jpg" alt="兒子站在苔蘚與銀色卵形裝置之間，像走進未來花園"><figcaption>兒子站在苔蘚與銀色卵形裝置之間，像走進未來花園<span>2023-08-23 11:14 · IMG_7767 · 68/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-069.jpg" alt="垂吊的花朵牆面，粉紫色小花密密麻麻垂下來"><figcaption>垂吊的花朵牆面，粉紫色小花密密麻麻垂下來<span>2023-08-23 11:20 · IMG_7776 · 69/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-070.jpg" alt="兒子在花園展區留影，身後是垂落的花簾"><figcaption>兒子在花園展區留影，身後是垂落的花簾<span>2023-08-23 11:21 · IMG_7782 · 70/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-071.jpg" alt="父子在花簾前合照，花影落在兩人肩上"><figcaption>父子在花簾前合照，花影落在兩人肩上<span>2023-08-23 11:24 · IMG_7791 · 71/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-072.jpg" alt="父子在花園裡笑著自拍，背景開滿了花"><figcaption>父子在花園裡笑著自拍，背景開滿了花<span>2023-08-23 11:24 · IMG_7793 · 72/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-073.jpg" alt="兒子蹲坐在花簾之間，比著手勢看鏡頭"><figcaption>兒子蹲坐在花簾之間，比著手勢看鏡頭<span>2023-08-23 11:27 · IMG_7802 · 73/200</span></figcaption></figure></div></section><section id="ch4"><div class="date">2023 年 8 月 23 日</div><h2>第四章 · 台場，鋼彈與自由女神</h2><p>下午在台場的室內遊樂場玩設施、逛動漫商店，和哆啦A夢坐同一張長椅，在海濱看自由女神與彩虹大橋，入夜後鋼彈亮起藍光。</p><div class="grid"><figure><img loading="lazy" src="images/tok-074.jpg" alt="午餐時間兒子托著腮坐在沙發座，桌上還沒上菜"><figcaption>午餐時間兒子托著腮坐在沙發座，桌上還沒上菜<span>2023-08-23 12:00 · IMG_7846 · 74/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-075.jpg" alt="兒子低頭吃著午餐，薯條和沙拉擺了一桌"><figcaption>兒子低頭吃著午餐，薯條和沙拉擺了一桌<span>2023-08-23 12:10 · IMG_7852 · 75/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-076.jpg" alt="爸爸舉著啤酒比讚，午餐也要有儀式感"><figcaption>爸爸舉著啤酒比讚，午餐也要有儀式感<span>2023-08-23 12:12 · IMG_7860 · 76/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-077.jpg" alt="兒子站在台場街頭，身後是商場與高架橋"><figcaption>兒子站在台場街頭，身後是商場與高架橋<span>2023-08-23 13:36 · IMG_7864 · 77/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-078.jpg" alt="兒子在台場人行道自拍，藍天白雲好天氣"><figcaption>兒子在台場人行道自拍，藍天白雲好天氣<span>2023-08-23 13:37 · IMG_7869 · 78/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-079.jpg" alt="父子與長頸鹿模型合照，兒子站在中間笑"><figcaption>父子與長頸鹿模型合照，兒子站在中間笑<span>2023-08-23 13:39 · IMG_7871 · 79/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-080.jpg" alt="室內遊樂場的舞台與燈光，紅色布景很有氣氛"><figcaption>室內遊樂場的舞台與燈光，紅色布景很有氣氛<span>2023-08-23 13:45 · IMG_7879 · 80/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-081.jpg" alt="室內雲霄飛車的鋼架結構，軌道在頭頂交錯"><figcaption>室內雲霄飛車的鋼架結構，軌道在頭頂交錯<span>2023-08-23 13:46 · IMG_7881 · 81/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-082.jpg" alt="雲霄飛車軌道與彩色燈光，速度感十足"><figcaption>雲霄飛車軌道與彩色燈光，速度感十足<span>2023-08-23 13:48 · IMG_7885 · 82/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-083.jpg" alt="兒子在遊戲設施前操作，工作人員在一旁協助"><figcaption>兒子在遊戲設施前操作，工作人員在一旁協助<span>2023-08-23 13:57 · IMG_7886 · 83/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-084.jpg" alt="兒子走下遊樂場的樓梯，紫色燈光灑在台階上"><figcaption>兒子走下遊樂場的樓梯，紫色燈光灑在台階上<span>2023-08-23 14:01 · IMG_7891 · 84/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-085.jpg" alt="鬼屋入口的面具與木造門面，陰森又有趣"><figcaption>鬼屋入口的面具與木造門面，陰森又有趣<span>2023-08-23 14:09 · IMG_7893 · 85/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-086.jpg" alt="遊樂設施入口前，父子排隊等著進場"><figcaption>遊樂設施入口前，父子排隊等著進場<span>2023-08-23 14:17 · IMG_7896 · 86/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-087.jpg" alt="進擊的巨人角色模型，立體機動裝置做得逼真"><figcaption>進擊的巨人角色模型，立體機動裝置做得逼真<span>2023-08-23 14:24 · IMG_7898 · 87/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-088.jpg" alt="STORM-G 設施招牌下人潮聚集，熱鬧滾滾"><figcaption>STORM-G 設施招牌下人潮聚集，熱鬧滾滾<span>2023-08-23 15:07 · IMG_7901 · 88/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-089.jpg" alt="大型圓形遊樂設施，燈光閃爍像太空艙"><figcaption>大型圓形遊樂設施，燈光閃爍像太空艙<span>2023-08-23 15:56 · IMG_7902 · 89/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-090.jpg" alt="節奏遊戲機台前站滿玩家，跟著音樂踩踏"><figcaption>節奏遊戲機台前站滿玩家，跟著音樂踩踏<span>2023-08-23 15:56 · IMG_7904 · 90/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-091.jpg" alt="相撲力士蠟像站在紅毯上，氣勢十足"><figcaption>相撲力士蠟像站在紅毯上，氣勢十足<span>2023-08-23 16:26 · IMG_7909 · 91/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-092.jpg" alt="台場海濱草地與海灣，遠處是彩虹大橋的方向"><figcaption>台場海濱草地與海灣，遠處是彩虹大橋的方向<span>2023-08-23 16:37 · IMG_7911 · 92/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-093.jpg" alt="台場海邊陽光灑落，雲朵在藍天裡堆成山"><figcaption>台場海邊陽光灑落，雲朵在藍天裡堆成山<span>2023-08-23 16:37 · IMG_7915 · 93/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-094.jpg" alt="父子在台場海濱合照，身後是海灣與大橋"><figcaption>父子在台場海濱合照，身後是海灣與大橋<span>2023-08-23 16:37 · IMG_7916 · 94/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-095.jpg" alt="台場自由女神像，舉著火炬望向東京灣"><figcaption>台場自由女神像，舉著火炬望向東京灣<span>2023-08-23 16:44 · IMG_7928 · 95/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-096.jpg" alt="兒子站在自由女神像前，藍天襯得雕像更挺拔"><figcaption>兒子站在自由女神像前，藍天襯得雕像更挺拔<span>2023-08-23 16:45 · IMG_7933 · 96/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-097.jpg" alt="父子在自由女神像前自拍，兩人都戴著笑容"><figcaption>父子在自由女神像前自拍，兩人都戴著笑容<span>2023-08-23 16:50 · IMG_7946 · 97/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-098.jpg" alt="兒子與超級英雄模型合照，站在店裡擺姿勢"><figcaption>兒子與超級英雄模型合照，站在店裡擺姿勢<span>2023-08-23 17:00 · IMG_7975 · 98/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-099.jpg" alt="兒子站在 Minecraft 商店前，綠色招牌很醒目"><figcaption>兒子站在 Minecraft 商店前，綠色招牌很醒目<span>2023-08-23 17:41 · IMG_8008 · 99/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-100.jpg" alt="龍貓造景與周邊商品，店裡像走進森林"><figcaption>龍貓造景與周邊商品，店裡像走進森林<span>2023-08-23 17:44 · IMG_8011 · 100/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-101.jpg" alt="哆啦A夢時光機造景，擺在商場戶外廣場"><figcaption>哆啦A夢時光機造景，擺在商場戶外廣場<span>2023-08-23 17:56 · IMG_7956 · 101/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-102.jpg" alt="兒子坐在長椅上與哆啦A夢並肩合照"><figcaption>兒子坐在長椅上與哆啦A夢並肩合照<span>2023-08-23 17:56 · IMG_7958 · 102/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-103.jpg" alt="父子一左一右坐在哆啦A夢身邊，畫面溫馨"><figcaption>父子一左一右坐在哆啦A夢身邊，畫面溫馨<span>2023-08-23 17:58 · IMG_7971 · 103/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-104.jpg" alt="哆啦A夢商店入口，藍色招牌下人來人往"><figcaption>哆啦A夢商店入口，藍色招牌下人來人往<span>2023-08-23 17:59 · IMG_7972 · 104/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-105.jpg" alt="筋肉人模型站在獎牌牆前，肌肉線條誇張"><figcaption>筋肉人模型站在獎牌牆前，肌肉線條誇張<span>2023-08-23 18:00 · IMG_7980 · 105/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-106.jpg" alt="兒子在紀念品店裡自拍，貨架上擺滿商品"><figcaption>兒子在紀念品店裡自拍，貨架上擺滿商品<span>2023-08-23 18:02 · IMG_7985 · 106/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-107.jpg" alt="Hello Kitty 商店裡，凱蒂貓模型站在門口迎客"><figcaption>Hello Kitty 商店裡，凱蒂貓模型站在門口迎客<span>2023-08-23 18:03 · IMG_7987 · 107/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-108.jpg" alt="兒子在商店貨架前挑東西，專心看著手上的商品"><figcaption>兒子在商店貨架前挑東西，專心看著手上的商品<span>2023-08-23 18:09 · IMG_7991 · 108/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-109.jpg" alt="兒子提著購物袋逛動漫商店，貨架滿滿都是寶物"><figcaption>兒子提著購物袋逛動漫商店，貨架滿滿都是寶物<span>2023-08-23 18:38 · IMG_8003 · 109/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-110.jpg" alt="兒子拿著粉紅色商品站在貨架前，對鏡頭微笑"><figcaption>兒子拿著粉紅色商品站在貨架前，對鏡頭微笑<span>2023-08-23 18:39 · IMG_8004 · 110/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-111.jpg" alt="兒子站在 Minecraft 商店入口，綠色燈光很亮眼"><figcaption>兒子站在 Minecraft 商店入口，綠色燈光很亮眼<span>2023-08-23 18:41 · IMG_8007 · 111/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-112.jpg" alt="入夜的鋼彈亮起藍光，站在台場夜空下"><figcaption>入夜的鋼彈亮起藍光，站在台場夜空下<span>2023-08-23 19:00 · IMG_8015 · 112/200</span></figcaption></figure></div></section><section id="ch5"><div class="date">2023 年 8 月 24 日</div><h2>第五章 · 上野，博物館裡的大世界</h2><p>第三天到上野：公園林蔭、蒸汽火車頭，還有博物館裡的鯨魚骨骼、動物標本與深海潛水艇，兒子看得目不轉睛。</p><div class="grid"><figure><img loading="lazy" src="images/tok-113.jpg" alt="電車裡兒子坐在座位上，抱著包包看鏡頭"><figcaption>電車裡兒子坐在座位上，抱著包包看鏡頭<span>2023-08-24 09:49 · IMG_8073 · 113/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-114.jpg" alt="博物館裡的動物標本，鹿、熊與北極熊齊聚一堂"><figcaption>博物館裡的動物標本，鹿、熊與北極熊齊聚一堂<span>2023-08-24 10:07 · IMG_8108 · 114/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-115.jpg" alt="上野公園廣場，藍天白雲下遊客散步"><figcaption>上野公園廣場，藍天白雲下遊客散步<span>2023-08-24 10:31 · IMG_8077 · 115/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-116.jpg" alt="父子在上野公園樹蔭下自拍，爸爸戴著白帽"><figcaption>父子在上野公園樹蔭下自拍，爸爸戴著白帽<span>2023-08-24 10:33 · IMG_8080 · 116/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-117.jpg" alt="兒子站在蒸汽火車頭前，黑色車身很有年代感"><figcaption>兒子站在蒸汽火車頭前，黑色車身很有年代感<span>2023-08-24 10:35 · IMG_8082 · 117/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-118.jpg" alt="博物館大廳裡的恐龍與動物骨骼，兒子在一旁看"><figcaption>博物館大廳裡的恐龍與動物骨骼，兒子在一旁看<span>2023-08-24 10:44 · IMG_8090 · 118/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-119.jpg" alt="懸吊的鯨魚骨骼標本，肋骨一根根展開"><figcaption>懸吊的鯨魚骨骼標本，肋骨一根根展開<span>2023-08-24 10:45 · IMG_8095 · 119/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-120.jpg" alt="父子在鯨魚標本下合照，頭頂是巨大的骨架"><figcaption>父子在鯨魚標本下合照，頭頂是巨大的骨架<span>2023-08-24 10:49 · IMG_8100 · 120/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-121.jpg" alt="彩繪玻璃圓頂下父子自拍，兒子吐舌搞怪"><figcaption>彩繪玻璃圓頂下父子自拍，兒子吐舌搞怪<span>2023-08-24 10:56 · IMG_8114 · 121/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-122.jpg" alt="深海潛水艇 Shinkai 6500 展示，白色艇身很醒目"><figcaption>深海潛水艇 Shinkai 6500 展示，白色艇身很醒目<span>2023-08-24 10:56 · IMG_8102 · 122/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-123.jpg" alt="兒子坐在博物館角落休息，陽光從窗邊灑進來"><figcaption>兒子坐在博物館角落休息，陽光從窗邊灑進來<span>2023-08-24 11:03 · IMG_8105 · 123/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-124.jpg" alt="獅子與豹的標本近在眼前，草原動物齊聚"><figcaption>獅子與豹的標本近在眼前，草原動物齊聚<span>2023-08-24 11:08 · IMG_8110 · 124/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-125.jpg" alt="博物館圓頂天花板，雕花與彩窗莊嚴典雅"><figcaption>博物館圓頂天花板，雕花與彩窗莊嚴典雅<span>2023-08-24 11:49 · IMG_8112 · 125/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-126.jpg" alt="江戶時代人物模型，穿著和服站在展櫃裡"><figcaption>江戶時代人物模型，穿著和服站在展櫃裡<span>2023-08-24 11:57 · IMG_8118 · 126/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-127.jpg" alt="兒子走在上野公園林蔭道，仰頭看著樹梢"><figcaption>兒子走在上野公園林蔭道，仰頭看著樹梢<span>2023-08-24 12:11 · IMG_8126 · 127/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-128.jpg" alt="公園裡的活動帳篷與藍色地墊，夏日祭典的氣氛"><figcaption>公園裡的活動帳篷與藍色地墊，夏日祭典的氣氛<span>2023-08-24 12:53 · IMG_8132 · 128/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-129.jpg" alt="兒子站在祭典廣場邊，手裡拿著手機"><figcaption>兒子站在祭典廣場邊，手裡拿著手機<span>2023-08-24 12:53 · IMG_8135 · 129/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-130.jpg" alt="兒子在祭典現場自拍，身後是帳篷與人潮"><figcaption>兒子在祭典現場自拍，身後是帳篷與人潮<span>2023-08-24 12:57 · IMG_8141 · 130/200</span></figcaption></figure></div></section><section id="ch6"><div class="date">2023 年 8 月 24 日</div><h2>第六章 · 阿美橫町、秋葉原與東京車站</h2><p>午後逛阿美橫町與秋葉原，扭蛋、模型、拉麵一樣不缺；入夜後到東京車站，紅磚站房在燈火裡靜靜站著，父子在廣場上散步。</p><div class="grid"><figure><img loading="lazy" src="images/tok-131.jpg" alt="阿美橫町街口兒子比勝利手勢，招牌林立"><figcaption>阿美橫町街口兒子比勝利手勢，招牌林立<span>2023-08-24 13:22 · IMG_8143 · 131/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-132.jpg" alt="阿美橫町入口招牌，街道兩旁店家熱鬧"><figcaption>阿美橫町入口招牌，街道兩旁店家熱鬧<span>2023-08-24 13:23 · IMG_8146 · 132/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-133.jpg" alt="秋葉原街景，動漫廣告看板爬滿整棟大樓"><figcaption>秋葉原街景，動漫廣告看板爬滿整棟大樓<span>2023-08-24 14:03 · IMG_8151 · 133/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-134.jpg" alt="扭蛋機牆前兒子伸手轉扭蛋，整面牆都是機台"><figcaption>扭蛋機牆前兒子伸手轉扭蛋，整面牆都是機台<span>2023-08-24 14:03 · IMG_8155 · 134/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-135.jpg" alt="七龍珠角色模型排排站，悟空的頭髮最搶眼"><figcaption>七龍珠角色模型排排站，悟空的頭髮最搶眼<span>2023-08-24 14:05 · IMG_8160 · 135/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-136.jpg" alt="拉麵店門口排著隊，兒子站在隊伍裡等"><figcaption>拉麵店門口排著隊，兒子站在隊伍裡等<span>2023-08-24 15:07 · IMG_8206 · 136/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-137.jpg" alt="兒子低頭吃拉麵，湯匙舀起濃郁湯頭"><figcaption>兒子低頭吃拉麵，湯匙舀起濃郁湯頭<span>2023-08-24 15:32 · IMG_8212 · 137/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-138.jpg" alt="秋葉原街道行人來往，招牌一路延伸到天邊"><figcaption>秋葉原街道行人來往，招牌一路延伸到天邊<span>2023-08-24 16:09 · IMG_8216 · 138/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-139.jpg" alt="POP MART 公仔站在櫃檯上，造型可愛誇張"><figcaption>POP MART 公仔站在櫃檯上，造型可愛誇張<span>2023-08-24 16:30 · IMG_8219 · 139/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-140.jpg" alt="魔法少女模型舉著法杖，披風做得精緻"><figcaption>魔法少女模型舉著法杖，披風做得精緻<span>2023-08-24 16:58 · IMG_8220 · 140/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-141.jpg" alt="拳擊手模型擺出出拳姿勢，肌肉線條分明"><figcaption>拳擊手模型擺出出拳姿勢，肌肉線條分明<span>2023-08-24 17:13 · IMG_8230 · 141/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-142.jpg" alt="秋葉原大樓外牆的巨幅動漫廣告，仰頭才看得完"><figcaption>秋葉原大樓外牆的巨幅動漫廣告，仰頭才看得完<span>2023-08-24 17:24 · IMG_8241 · 142/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-143.jpg" alt="爸爸在居酒屋舉著啤酒，桌上還有第二杯"><figcaption>爸爸在居酒屋舉著啤酒，桌上還有第二杯<span>2023-08-24 18:30 · IMG_8251 · 143/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-144.jpg" alt="兒子坐在餐廳裡看手機，桌上是吃到一半的定食"><figcaption>兒子坐在餐廳裡看手機，桌上是吃到一半的定食<span>2023-08-24 18:37 · IMG_8260 · 144/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-145.jpg" alt="父子同桌吃晚餐，桌上擺滿小菜與啤酒"><figcaption>父子同桌吃晚餐，桌上擺滿小菜與啤酒<span>2023-08-24 18:39 · IMG_8263 · 145/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-146.jpg" alt="東京車站夜景，紅磚站房與高樓燈火相映"><figcaption>東京車站夜景，紅磚站房與高樓燈火相映<span>2023-08-24 20:33 · IMG_8266 · 146/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-147.jpg" alt="爸爸在東京車站前自拍，站房燈光在身後亮著"><figcaption>爸爸在東京車站前自拍，站房燈光在身後亮著<span>2023-08-24 20:34 · IMG_8272 · 147/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-148.jpg" alt="東京車站側面夜景，街道與大樓燈火通明"><figcaption>東京車站側面夜景，街道與大樓燈火通明<span>2023-08-24 20:37 · IMG_8282 · 148/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-149.jpg" alt="車站旁的長廊，燈光一路延伸看不到盡頭"><figcaption>車站旁的長廊，燈光一路延伸看不到盡頭<span>2023-08-24 20:48 · IMG_8285 · 149/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-150.jpg" alt="東京車站與丸之內高樓夜景，廣場上人影稀疏"><figcaption>東京車站與丸之內高樓夜景，廣場上人影稀疏<span>2023-08-24 20:51 · IMG_8289 · 150/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-151.jpg" alt="丸之內林蔭大道夜裡亮起路燈，街道筆直延伸"><figcaption>丸之內林蔭大道夜裡亮起路燈，街道筆直延伸<span>2023-08-24 20:51 · IMG_8291 · 151/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-152.jpg" alt="夜裡戶外座位的一杯啤酒，背景是城市綠意"><figcaption>夜裡戶外座位的一杯啤酒，背景是城市綠意<span>2023-08-24 20:57 · IMG_8300 · 152/200</span></figcaption></figure></div></section><section id="ch7"><div class="date">2023 年 8 月 25 日</div><h2>第七章 · 新宿白天，拉麵與模型</h2><p>最後一天在新宿：歌舞伎町的街道、拉麵店的熱氣、書店咖啡座與變形金剛模型，父子穿著同色藍衣，慢慢逛、慢慢吃。</p><div class="grid"><figure><img loading="lazy" src="images/tok-153.jpg" alt="第四天出發，父子穿著同色藍衣在街邊自拍"><figcaption>第四天出發，父子穿著同色藍衣在街邊自拍<span>2023-08-25 09:53 · IMG_8303 · 153/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-154.jpg" alt="兒子坐在路邊石階上，戴著帽子看鏡頭"><figcaption>兒子坐在路邊石階上，戴著帽子看鏡頭<span>2023-08-25 11:00 · IMG_8307 · 154/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-155.jpg" alt="新宿高樓街道，藍天白雲下車流穿梭"><figcaption>新宿高樓街道，藍天白雲下車流穿梭<span>2023-08-25 11:11 · IMG_8308 · 155/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-156.jpg" alt="歌舞伎町白天的街道，招牌林立人潮漸多"><figcaption>歌舞伎町白天的街道，招牌林立人潮漸多<span>2023-08-25 13:06 · IMG_8321 · 156/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-157.jpg" alt="廁所使用禮儀圖示牆，幽默的圖案讓人會心一笑"><figcaption>廁所使用禮儀圖示牆，幽默的圖案讓人會心一笑<span>2023-08-25 13:14 · IMG_8332 · 157/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-158.jpg" alt="拉麵店裡兒子對鏡頭微笑，身後是手寫菜單牆"><figcaption>拉麵店裡兒子對鏡頭微笑，身後是手寫菜單牆<span>2023-08-25 13:17 · IMG_8334 · 158/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-159.jpg" alt="兒子端著拉麵比手勢，叉燒鋪滿整個碗面"><figcaption>兒子端著拉麵比手勢，叉燒鋪滿整個碗面<span>2023-08-25 13:21 · IMG_8335 · 159/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-160.jpg" alt="爸爸吃拉麵配啤酒，筷子夾起麵條準備入口"><figcaption>爸爸吃拉麵配啤酒，筷子夾起麵條準備入口<span>2023-08-25 13:22 · IMG_8338 · 160/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-161.jpg" alt="兒子吃麵吃到做鬼臉，拉著海苔逗鏡頭"><figcaption>兒子吃麵吃到做鬼臉，拉著海苔逗鏡頭<span>2023-08-25 13:25 · IMG_8343 · 161/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-162.jpg" alt="新宿街道望向都廳大樓，尖塔在藍天裡聳立"><figcaption>新宿街道望向都廳大樓，尖塔在藍天裡聳立<span>2023-08-25 13:42 · IMG_8345 · 162/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-163.jpg" alt="父子在新宿街頭合照，身後是繭型大樓"><figcaption>父子在新宿街頭合照，身後是繭型大樓<span>2023-08-25 14:05 · IMG_8347 · 163/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-164.jpg" alt="伊勢丹百貨大樓外觀，街道上行人來往"><figcaption>伊勢丹百貨大樓外觀，街道上行人來往<span>2023-08-25 14:51 · IMG_8350 · 164/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-165.jpg" alt="新宿斑馬線人潮過馬路，大樓招牌圍繞四周"><figcaption>新宿斑馬線人潮過馬路，大樓招牌圍繞四周<span>2023-08-25 14:51 · IMG_8351 · 165/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-166.jpg" alt="兒子與怪獸模型合照，站在店門口擺姿勢"><figcaption>兒子與怪獸模型合照，站在店門口擺姿勢<span>2023-08-25 15:01 · IMG_8354 · 166/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-167.jpg" alt="兒子在樂器行櫥窗前，背後掛著電吉他"><figcaption>兒子在樂器行櫥窗前，背後掛著電吉他<span>2023-08-25 15:01 · IMG_8355 · 167/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-168.jpg" alt="動漫角色立牌站在店裡，造型帥氣"><figcaption>動漫角色立牌站在店裡，造型帥氣<span>2023-08-25 15:05 · IMG_8359 · 168/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-169.jpg" alt="紅髮動漫少女的大型畫作，眼睛畫得細緻"><figcaption>紅髮動漫少女的大型畫作，眼睛畫得細緻<span>2023-08-25 15:06 · IMG_8360 · 169/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-170.jpg" alt="雙馬尾少女插畫，粉嫩色調充滿少女感"><figcaption>雙馬尾少女插畫，粉嫩色調充滿少女感<span>2023-08-25 15:07 · IMG_8363 · 170/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-171.jpg" alt="兒子坐在書店咖啡座比手勢，身後是整面書牆"><figcaption>兒子坐在書店咖啡座比手勢，身後是整面書牆<span>2023-08-25 15:13 · IMG_8365 · 171/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-172.jpg" alt="變形金剛密卡登模型，銀色裝甲威風凜凜"><figcaption>變形金剛密卡登模型，銀色裝甲威風凜凜<span>2023-08-25 15:24 · IMG_8378 · 172/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-173.jpg" alt="大黃蜂模型站在展示台上，黃黑配色搶眼"><figcaption>大黃蜂模型站在展示台上，黃黑配色搶眼<span>2023-08-25 15:25 · IMG_8383 · 173/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-174.jpg" alt="爸爸坐在咖啡座舉杯，店裡燈光溫暖"><figcaption>爸爸坐在咖啡座舉杯，店裡燈光溫暖<span>2023-08-25 15:28 · IMG_8368 · 174/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-175.jpg" alt="父子在龍形招牌店門前合照，招牌金光閃閃"><figcaption>父子在龍形招牌店門前合照，招牌金光閃閃<span>2023-08-25 16:15 · IMG_8408 · 175/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-176.jpg" alt="大黃蜂模型特寫，機械手臂細節滿滿"><figcaption>大黃蜂模型特寫，機械手臂細節滿滿<span>2023-08-25 16:26 · IMG_8390 · 176/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-177.jpg" alt="兒子站在 YEBISU BAR 門前，菜單看板在身後"><figcaption>兒子站在 YEBISU BAR 門前，菜單看板在身後<span>2023-08-25 17:13 · IMG_8399 · 177/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-178.jpg" alt="餐廳櫥窗裡的食物模型，擺得像真的一樣誘人"><figcaption>餐廳櫥窗裡的食物模型，擺得像真的一樣誘人<span>2023-08-25 17:13 · IMG_8402 · 178/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-179.jpg" alt="龍形招牌特寫，金色龍身盤踞在店門上方"><figcaption>龍形招牌特寫，金色龍身盤踞在店門上方<span>2023-08-25 17:15 · IMG_8406 · 179/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-180.jpg" alt="兒子站在歌舞伎町街道，霓虹招牌開始亮起"><figcaption>兒子站在歌舞伎町街道，霓虹招牌開始亮起<span>2023-08-25 17:20 · IMG_8418 · 180/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-181.jpg" alt="兒子躺在紅色沙發上休息，逛累了先躺一下"><figcaption>兒子躺在紅色沙發上休息，逛累了先躺一下<span>2023-08-25 17:23 · IMG_8411 · 181/200</span></figcaption></figure></div></section><section id="ch8"><div class="date">2023 年 8 月 25 日</div><h2>第八章 · 歌舞伎町之夜，宵夜收尾</h2><p>入夜的新宿霓虹閃爍，父子在一番街牌樓下合照，進居酒屋吃壽司串燒，最後以深夜食堂的拉麵收尾，晴空塔在遠處陪著這趟旅程落幕。</p><div class="grid"><figure><img loading="lazy" src="images/tok-182.jpg" alt="入夜的居酒屋大樓，整棟燈火通明招牌林立"><figcaption>入夜的居酒屋大樓，整棟燈火通明招牌林立<span>2023-08-25 18:24 · IMG_8429 · 182/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-183.jpg" alt="居酒屋內部座無虛席，燈籠與菜單貼滿牆面"><figcaption>居酒屋內部座無虛席，燈籠與菜單貼滿牆面<span>2023-08-25 18:31 · IMG_8430 · 183/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-184.jpg" alt="兒子在居酒屋吃壽司，前景是一大杯啤酒"><figcaption>兒子在居酒屋吃壽司，前景是一大杯啤酒<span>2023-08-25 18:43 · IMG_8432 · 184/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-185.jpg" alt="握壽司三貫擺在石板上，鮪魚油亮誘人"><figcaption>握壽司三貫擺在石板上，鮪魚油亮誘人<span>2023-08-25 18:43 · IMG_8434 · 185/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-186.jpg" alt="兒子舉著串燒比讚，桌上擺滿烤串"><figcaption>兒子舉著串燒比讚，桌上擺滿烤串<span>2023-08-25 18:47 · IMG_8436 · 186/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-187.jpg" alt="父子在居酒屋同桌舉杯，桌上小菜豐盛"><figcaption>父子在居酒屋同桌舉杯，桌上小菜豐盛<span>2023-08-25 18:48 · IMG_8440 · 187/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-188.jpg" alt="新宿夜晚霓虹閃爍，計程車穿過熱鬧路口"><figcaption>新宿夜晚霓虹閃爍，計程車穿過熱鬧路口<span>2023-08-25 19:21 · IMG_8441 · 188/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-189.jpg" alt="歌舞伎町高樓夜景，整棟大樓掛滿招牌"><figcaption>歌舞伎町高樓夜景，整棟大樓掛滿招牌<span>2023-08-25 19:23 · IMG_8443 · 189/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-190.jpg" alt="父子在歌舞伎町一番街牌樓下合照，紅色拱門在頭頂"><figcaption>父子在歌舞伎町一番街牌樓下合照，紅色拱門在頭頂<span>2023-08-25 19:24 · IMG_8445 · 190/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-191.jpg" alt="歌舞伎町街道夜景，人潮在霓虹下穿梭"><figcaption>歌舞伎町街道夜景，人潮在霓虹下穿梭<span>2023-08-25 19:25 · IMG_8450 · 191/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-192.jpg" alt="居酒屋門口燈籠一排亮著，暖光吸引路人"><figcaption>居酒屋門口燈籠一排亮著，暖光吸引路人<span>2023-08-25 19:25 · IMG_8454 · 192/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-193.jpg" alt="GiGO 遊樂場門口夜裡人潮聚集，招牌亮眼"><figcaption>GiGO 遊樂場門口夜裡人潮聚集，招牌亮眼<span>2023-08-25 19:26 · IMG_8457 · 193/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-194.jpg" alt="歌舞伎町一番街牌樓全景，夜裡人來人往"><figcaption>歌舞伎町一番街牌樓全景，夜裡人來人往<span>2023-08-25 19:30 · IMG_8506 · 194/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-195.jpg" alt="街頭藝人在路邊彈吉他演唱，夜色裡的歌聲"><figcaption>街頭藝人在路邊彈吉他演唱，夜色裡的歌聲<span>2023-08-25 19:40 · IMG_8517 · 195/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-196.jpg" alt="雲層裡的晴空塔夜景，塔身在霧氣中發光"><figcaption>雲層裡的晴空塔夜景，塔身在霧氣中發光<span>2023-08-25 19:51 · IMG_8519 · 196/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-197.jpg" alt="街道盡頭的晴空塔，路燈一路延伸過去"><figcaption>街道盡頭的晴空塔，路燈一路延伸過去<span>2023-08-25 21:30 · IMG_8520 · 197/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-198.jpg" alt="深夜食堂父子同桌，兒子比著手勢吃宵夜"><figcaption>深夜食堂父子同桌，兒子比著手勢吃宵夜<span>2023-08-25 23:35 · IMG_8525 · 198/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-199.jpg" alt="兒子深夜吃著拉麵，碗裡熱氣騰騰"><figcaption>兒子深夜吃著拉麵，碗裡熱氣騰騰<span>2023-08-25 23:42 · IMG_8526 · 199/200</span></figcaption></figure>
+<figure><img loading="lazy" src="images/tok-200.jpg" alt="夜裡街道望向晴空塔，塔尖在雲端閃爍"><figcaption>夜裡街道望向晴空塔，塔尖在雲端閃爍<span>2023-08-25 23:50 · IMG_8530 · 200/200</span></figcaption></figure></div></section>
+<section id="mood" class="mood"><div class="date">心情寫照</div><h2>父子東京，慢慢走</h2>
+<p>有些旅行是為了看風景，有些旅行，是為了陪一個人長大。這四天在東京，我們登上晴空塔看整座城市，在 teamLab 的光裡笑到不行，在台場和哆啦A夢坐同一張長椅，在上野的博物館裡抬頭看鯨魚的骨骼，在秋葉原轉扭蛋，在歌舞伎町的霓虹下吃串燒。行程排得滿滿的，但記住的往往不是景點，而是兒子做鬼臉的瞬間、吃拉麵專注的側臉、逛累了躺在沙發上的樣子。</p>
+<p>孩子長得很快，快到有一天，他會自己搭飛機、自己規劃行程，不再需要爸爸陪。所以趁現在還能一起出門，就一起走吧——慢慢走，走到他比我還高的那一天，這些照片會替我們記得，2023 年的夏天，我們在東京，父子倆，笑得很開心。</p></section>
+<div id="lb"><button id="close">×</button><button id="prev">‹</button><img id="lbimg"><button id="next">›</button><div id="cap"></div></div>
+<script>
+var imgs=[].slice.call(document.querySelectorAll('figure img')),cur=0,lb=document.getElementById('lb');
+function show(i){cur=(i+imgs.length)%imgs.length;document.getElementById('lbimg').src=imgs[cur].src;document.getElementById('cap').textContent=imgs[cur].alt;}
+imgs.forEach(function(im,i){im.onclick=function(){lb.style.display='block';show(i);};});
+document.getElementById('close').onclick=function(){lb.style.display='none';};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();show(cur-1);};
+document.getElementById('next').onclick=function(e){e.stopPropagation();show(cur+1);};
+lb.onclick=function(e){if(e.target===lb)lb.style.display='none';};
+document.addEventListener('keydown',function(e){if(lb.style.display!=='block')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+</script>
+
+<script>
+(function(){
+var header=document.querySelector('header');
+if(header){var bg=getComputedStyle(header).backgroundImage;if(bg&&bg!=='none'){document.documentElement.style.setProperty('--hero',bg);header.style.backgroundImage='none';}}
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+var tb=document.createElement('button');tb.id='topBtn';tb.textContent='↑';tb.title='回到頂部';tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tb);
+var hd=document.querySelector('header>div,.hero .t');
+addEventListener('scroll',function(){var h=document.documentElement,y=h.scrollTop;bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';tb.classList.toggle('show',y>700);if(hd&&y<innerHeight)hd.style.transform='translateY('+(y*.28)+'px)';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('figure,.card').forEach(function(f,i){f.style.transitionDelay=(i%4)*70+'ms';io.observe(f);});
+document.querySelectorAll('section h2,.ch h2').forEach(function(el){io.observe(el);});
+if(matchMedia('(pointer:fine)').matches){document.querySelectorAll('figure,.card').forEach(function(f){
+ f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='translateY(-6px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+ f.addEventListener('pointerleave',function(){f.style.transform='';});
+});}
+var secs=[].slice.call(document.querySelectorAll('section[id]')),links=[].slice.call(document.querySelectorAll('nav a'));
+if(secs.length&&links.length){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active',a.hash==='#'+e.target.id);});});},{rootMargin:'-35% 0px -55% 0px'});secs.forEach(function(s){io2.observe(s);});}
+})();
+</script></body></html>
